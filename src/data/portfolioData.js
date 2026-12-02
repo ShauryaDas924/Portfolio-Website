@@ -19,7 +19,7 @@ export const buildCards = [
 export const products = [
   {
   id: 'native-macos-website-restriction-platform',
-  name: 'FocusLock DNS Guard',
+  name: 'Website Blocker',
   subtitle: 'Native macOS Website Restriction Platform',
   description:
     'Native Swift and SwiftUI macOS platform for reliable website restrictions, scheduling, browser coordination, lifecycle recovery, and privacy-conscious local enforcement.',
@@ -62,7 +62,7 @@ export const products = [
 },
   {
   id: 'native-macos-application-management-platform',
-  name: 'MacAppTimeGuard',
+  name: 'Application Manager',
   subtitle: 'Native macOS Application Management Platform',
   description:
     'Native SwiftUI and AppKit macOS application-management product for usage limits, schedules, focused sessions, protected settings, and reliable lifecycle behavior.',
@@ -105,7 +105,7 @@ export const products = [
 },
   {
     id: 'evrana',
-    name: 'Evrana',
+    name: 'Reflection Platform',
     description:
       'Cross-platform AI habit-support and reflection app with React web, FastAPI backend, PostgreSQL persistence, OpenAI workflows, and SwiftUI iOS client.',
     shortDescription:
